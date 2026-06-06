@@ -1,0 +1,480 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #eef1f4;
+    color: #1f2937;
+    line-height: 1.6;
+    position: relative;
+}
+
+/* =========================
+   LINEA GUIDA (TECH STYLE)
+   ========================= */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 40px;
+    width: 3px;
+    height: 100vh;
+
+    /* meno “blu gaming”, più tech sobrio */
+    background: linear-gradient(
+        to bottom,
+        transparent,
+        rgba(31, 41, 55, 0.25),
+        rgba(31, 41, 55, 0.45),
+        rgba(31, 41, 55, 0.25),
+        transparent
+    );
+
+    opacity: 0.6;
+    z-index: 0;
+    border-radius: 2px;
+}
+
+/* =========================
+   CONTENUTO SOPRA LA LINEA
+   ========================= */
+header.hero,
+section,
+footer {
+    position: relative;
+    z-index: 1;
+}
+
+/* =========================
+   HERO (IDENTITÀ FORTE)
+   ========================= */
+header.hero {
+    background: #111827;
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+/* TITOLI */
+h1, h2 {
+    margin-bottom: 10px;
+}
+
+/* =========================
+   SEZIONI
+   ========================= */
+section {
+    padding: 50px 20px;
+    max-width: 900px;
+    margin: auto;
+    position: relative;
+}
+
+/* NODI LINEA (più soft) */
+section::before {
+    content: "";
+    position: absolute;
+    left: 50px;
+    top: 25px;
+    width: 10px;
+    height: 10px;
+
+    background: #111827;
+    border-radius: 50%;
+    opacity: 0.25;
+}
+
+/* =========================
+   CARD (TECH ACCENT STYLE)
+   ========================= */
+.card {
+    background: #ffffff;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 14px;
+
+    border: 1px solid rgba(17, 24, 39, 0.12);
+
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.10);
+}
+
+/* DETTAGLI SERVIZI */
+.card .details p {
+    margin: 5px 0;
+    padding-left: 5px;
+}
+
+/* =========================
+   BOTTONI
+   ========================= */
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 22px;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background: #1d4ed8;
+    transform: scale(1.03);
+}
+
+/* =========================
+   CONTATTI
+   ========================= */
+.contact {
+    background: #ffffff;
+    padding: 40px 20px;
+    border-radius: 14px;
+    max-width: 900px;
+    margin: 40px auto;
+
+    border: 1px solid rgba(17, 24, 39, 0.12);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+.contact a {
+    display: inline-block;
+    margin-top: 8px;
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact a:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   FOOTER
+   ========================= */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #111827;
+    color: white;
+}
+
+/* =========================
+   LAYOUT GENERALE OFFSET
+   ========================= */
+section, header.hero, footer {
+    padding-left: 80px;
+}
+
+/* =========================
+   HARU LAYOUT
+   ========================= */
+.haru-card {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.haru-info {
+    flex: 1;
+    min-width: 250px;
+}
+
+.haru-media {
+    flex: 1;
+    min-width: 250px;
+}
+
+/* immagine principale */
+.project-showcase img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 14px;
+    object-fit: contain;
+
+    cursor: zoom-in;
+}
+
+/* thumbnails */
+.project-thumbnails {
+    display: flex;
+    gap: 10px;
+    margin-top: 12px;
+    flex-wrap: wrap;
+}
+
+.project-thumbnails img {
+    width: 80px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 10px;
+    cursor: pointer;
+
+    opacity: 0.75;
+    transition: 0.2s ease;
+}
+
+.project-thumbnails img:hover {
+    opacity: 1;
+    transform: scale(1.05);
+}
+
+/* LIGHTBOX */
+#lightbox {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0,0,0,0.85);
+    display: none;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 9999;
+    cursor: zoom-out;
+}
+
+#lightbox img {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 10px;
+}
+
+.portfolio-card {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.portfolio-info {
+    flex: 1;
+    min-width: 250px;
+}
+
+.portfolio-media {
+    flex: 1;
+    min-width: 250px;
+}
+
+/* stessa logica Haru ma leggermente più compatta */
+.portfolio-media .project-showcase img {
+    max-height: 280px;
+    object-fit: cover;
+}
+
+.contact p {
+    margin: 10px 0;
+}
+
+.contact a {
+    display: inline-block;
+}
+
+@media (max-width: 768px) {
+
+    /* elimina offset laterale che su mobile è veleno */
+    section, header.hero, footer {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    body::before {
+        display: none; /* la linea guida su mobile è inutile e rompe tutto */
+    }
+
+    /* HARU + PORTFOLIO: da due colonne a una */
+    .haru-card {
+        flex-direction: column;
+    }
+
+    .haru-media,
+    .haru-info {
+        width: 100%;
+    }
+
+    /* immagini progetto: mai più tagli */
+    .project-showcase img {
+        max-height: none;
+        width: 100%;
+        object-fit: contain;
+    }
+
+    /* thumbnails più gestibili */
+    .project-thumbnails {
+        justify-content: center;
+    }
+
+    .project-thumbnails img {
+        width: 60px;
+        height: 50px;
+    }
+
+    /* card più compatte */
+    .card {
+        margin: 10px 0;
+        padding: 15px;
+    }
+}
+
+.haru-info hr,
+.portfolio-info hr {
+    margin: 18px 0;
+    border: none;
+    height: 1px;
+    background: rgba(17,24,39,0.12);
+}
+
+.haru-info h4,
+.portfolio-info h4 {
+    margin-bottom: 8px;
+    color: #111827;
+}
+
+#haru-description,
+#portfolio-description {
+    color: #4b5563;
+    font-size: 0.95rem;
+}
+
+/* =========================
+   SERVIZI LAYOUT MODERNO
+   ========================= */
+
+.service-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.service-text {
+    flex: 1;
+}
+
+.service-icon {
+    font-size: 42px;
+    opacity: 0.7;
+    min-width: 60px;
+    text-align: center;
+}
+
+.service-card:hover .service-icon {
+    transform: scale(1.1);
+    transition: 0.2s ease;
+}
+
+.subtitle {
+    color: #6b7280;
+    margin-top: 5px;
+}
+
+.tag {
+    margin-top: 12px;
+    font-size: 0.9rem;
+    color: #374151;
+    background: rgba(37, 99, 235, 0.08);
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 8px;
+}
+
+/* =========================
+   MOBILE FIX (RESPONSIVE)
+   ========================= */
+
+@media (max-width: 768px) {
+
+    /* elimina offset laterale inutile */
+    section,
+    header.hero,
+    footer {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    body::before {
+        left: 10px;
+        opacity: 0.2;
+    }
+
+    /* CARD: da orizzontale a verticale */
+    .haru-card,
+    .portfolio-card,
+    .service-card {
+        flex-direction: column;
+    }
+
+    .haru-media,
+    .haru-info,
+    .portfolio-media,
+    .portfolio-info {
+        width: 100%;
+    }
+
+    /* immagini più gestibili */
+    .project-showcase img {
+        max-height: 220px;
+    }
+
+    .project-thumbnails {
+        justify-content: center;
+    }
+
+    /* icone servizi centrate sotto */
+    .service-icon {
+        margin-top: 10px;
+        font-size: 34px;
+    }
+
+    /* riduce “effetto desktop pesante” */
+    .card {
+        margin: 12px 0;
+        padding: 16px;
+    }
+}
+
+/* fix hero section */
+.hero-focus {
+    margin-top: 10px;
+    font-size: 1.1rem;
+    opacity: 0.95;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero-subtext {
+    margin-top: 10px;
+    font-size: 0.95rem;
+    opacity: 0.75;
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero-badges {
+    margin-top: 18px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.hero-badges span {
+    background: rgba(255,255,255,0.08);
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    opacity: 0.9;
+}

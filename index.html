@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alessandro Ruvolo - Supporto Informatico</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- HERO -->
+<header class="hero">
+
+    <h1>Alessandro Ruvolo</h1>
+    <h2>Supporto Informatico & Sviluppo web</h2>
+
+    <p class="hero-focus">
+        Soluzioni pratiche per PC, smartphone e siti Web.
+        Semplifico la tecnologia senza complicazioni inutili.
+    </p>
+
+    <div class="hero-badges">
+        <span>💻 PC</span>
+        <span>📱 Mobile</span>
+        <span>🌐 Web</span>
+        <span>🧠 AI</span>
+    </div>
+
+    <p class="hero-subtext">
+        Assistenza tecnica, automazione e piccoli progetti digitali per privati e attività.
+    </p>
+
+    <a href="#contatti" class="btn">Contattami</a>
+
+</header>
+
+    <!-- CHI SONO -->
+<section class="about">
+    <h2>Chi sono</h2>
+
+    <p>
+        Sono un tecnico informatico con interesse per sviluppo web, automazione e intelligenza artificiale.
+        Lavoro su progetti pratici, cercando sempre soluzioni semplici ma efficaci.
+    </p>
+
+    <p>
+        Mi occupo di assistenza informatica, creazione di siti web e sperimentazione con strumenti AI
+        per migliorare processi e flussi di lavoro.
+    </p>
+
+    <p>
+        Sto costruendo un percorso che unisce sviluppo, sperimentazione e applicazioni reali,
+        con l’obiettivo di trasformare idee tecniche in strumenti utilizzabili.
+    </p>
+</section>
+
+    <!-- SERVIZI -->
+<section class="services">
+    <h2>Servizi</h2>
+
+    <div class="card service-card">
+        <div class="service-text">
+            <h3>Assistenza PC</h3>
+            <p class="subtitle">Risoluzione problemi e ottimizzazione sistema</p>
+
+            <div class="details">
+                <p>• Analisi problemi lentezza</p>
+                <p>• Pulizia software inutili</p>
+                <p>• Ottimizzazione avvio sistema</p>
+                <p>• Installazione e configurazioni base</p>
+            </div>
+
+            <p class="tag">Ideale per: PC lenti, errori, manutenzione</p>
+        </div>
+
+        <div class="service-icon">💻</div>
+    </div>
+
+
+    <div class="card service-card">
+        <div class="service-text">
+            <h3>Assistenza Smartphone</h3>
+            <p class="subtitle">Configurazione e gestione dispositivi Android</p>
+
+            <div class="details">
+                <p>• Configurazione account Google</p>
+                <p>• Backup foto e dati</p>
+                <p>• Trasferimento dati tra dispositivi</p>
+                <p>• Gestione spazio e app</p>
+            </div>
+
+            <p class="tag">Ideale per: configurazioni, migrazione dati</p>
+        </div>
+
+        <div class="service-icon">📱</div>
+    </div>
+
+
+    <div class="card service-card">
+        <div class="service-text">
+            <h3>Supporto AI</h3>
+            <p class="subtitle">Uso pratico di ChatGPT e strumenti AI</p>
+
+            <div class="details">
+                <p>• Creazione prompt efficaci</p>
+                <p>• Utilizzo AI per studio e lavoro</p>
+                <p>• Organizzazione attività con AI</p>
+                <p>• Introduzione strumenti moderni</p>
+            </div>
+
+            <p class="tag">Ideale per: studenti, professionisti, automazione</p>
+        </div>
+
+        <div class="service-icon">🧠</div>
+    </div>
+
+
+    <div class="card service-card">
+        <div class="service-text">
+            <h3>Siti Web</h3>
+            <p class="subtitle">Creazione siti vetrina semplici</p>
+
+            <div class="details">
+                <p>• Struttura sito base</p>
+                <p>• Pagina servizi e contatti</p>
+                <p>• Design responsive</p>
+                <p>• Pubblicazione online</p>
+            </div>
+
+            <p class="tag">Ideale per: attività locali e freelance</p>
+        </div>
+
+        <div class="service-icon">🌐</div>
+    </div>
+
+</section>
+
+    <!-- PROGETTI -->
+    <section class="projects">
+        <h2>Progetti</h2>
+
+    <!-- HARU CARD FIXATA -->
+<div class="card haru-card">
+
+    <!-- COLONNA TESTO -->
+    <div class="haru-info">
+
+        <h3>Haru AI</h3>
+
+        <p>
+            Sistema sperimentale di assistente virtuale progettato per combinare
+            memoria persistente, comprensione contestuale e adattamento comportamentale
+            all'interno di un'architettura modulare.
+        </p>
+
+        <hr>
+
+        <h4>Dettaglio visualizzato</h4>
+
+        <p id="haru-description">
+            Panoramica generale del progetto Haru, della sua identità visiva e delle
+            principali componenti che compongono il sistema.
+        </p>
+
+    </div>
+
+    <!-- COLONNA MEDIA -->
+    <div class="haru-media">
+
+        <!-- IMMAGINE PRINCIPALE -->
+        <div class="project-showcase">
+            <img
+                 id="haru-main-image"
+                 src="assets/img/poster_haru.png"
+                 alt="Poster principale Haru"
+                 onclick="openLightbox(this.src)">
+        </div>
+
+        <!-- MINIATURE -->
+        <div class="project-thumbnails">
+
+            <img
+                src="assets/img/poster_haru.png"
+                alt="Poster Haru"
+                onclick="
+                    document.getElementById('haru-main-image').src=this.src;
+                    document.getElementById('haru-description').innerText=
+                    'Panoramica generale del progetto Haru, della sua identità visiva e delle principali componenti che compongono il sistema.';
+                ">
+
+            <img
+                src="assets/img/Haru_chat.png"
+                alt="Chat Haru"
+                onclick="
+                    document.getElementById('haru-main-image').src=this.src;
+                    document.getElementById('haru-description').innerText=
+                    'Esempio di conversazione reale con Haru e delle capacità di interazione offerte all’utente.';
+                ">
+
+            <img
+                src="assets/img/Haru_backend.png"
+                alt="Terminale Haru"
+                onclick="
+                    document.getElementById('haru-main-image').src=this.src;
+                    document.getElementById('haru-description').innerText=
+                    'Visualizzazione interna del sistema di elaborazione dei messaggi, utilizzato per analizzare e classificare le interazioni.';
+                ">
+
+            <img
+                src="assets/img/Haru_memoryispector.png"
+                alt="Memory inspector Haru"
+                onclick="
+                    document.getElementById('haru-main-image').src=this.src;
+                    document.getElementById('haru-description').innerText=
+                    'Strumento dedicato all’ispezione e alla gestione delle memorie archiviate dal sistema.';
+                ">
+
+        </div>
+
+    </div>
+
+</div>
+<!-- FINE HARU CARD -->
+
+<div class="card portfolio-card">
+
+    <!-- TESTO -->
+    <div class="portfolio-info">
+
+        <h3>Portfolio personale</h3>
+
+        <p>
+            Sito web sviluppato per presentazione servizi
+            di supporto informatico e sviluppo web.
+        </p>
+
+        <hr>
+
+        <h4>Dettaglio visualizzato</h4>
+
+        <p id="portfolio-description">
+            Struttura generale del progetto e organizzazione delle risorse utilizzate per la realizzazione del sito.
+        </p>
+
+    </div>
+
+    <!-- MEDIA -->
+    <div class="portfolio-media">
+
+        <!-- IMMAGINE PRINCIPALE -->
+        <div class="project-showcase">
+
+            <img
+                id="portfolio-main-image"
+                src="assets/img/Portfolio_sistema.png"
+                alt="Screenshot principale portfolio"
+                onclick="openLightbox(this.src)"
+            >
+
+        </div>
+
+        <!-- THUMBNAILS -->
+        <div class="project-thumbnails">
+
+            <img
+                src="assets/img/Portfolio_sistema.png"
+                alt="Sistema portfolio"
+                onclick="
+                    document.getElementById('portfolio-main-image').src=this.src;
+                    document.getElementById('portfolio-description').innerText=
+                    'Struttura generale del progetto e organizzazione delle risorse utilizzate per la realizzazione del sito.';
+                "
+            >
+
+            <img
+                src="assets/img/Portfolio_css.png"
+                alt="CSS portfolio"
+                onclick="
+                    document.getElementById('portfolio-main-image').src=this.src;
+                    document.getElementById('portfolio-description').innerText=
+                    'Gestione dello stile grafico del sito tramite CSS, inclusi layout responsive, card e componenti visivi.';
+                "
+            >
+
+            <!-- futura immagine -->
+            <!--
+            <img
+                src="assets/img/Portfolio_extra.png"
+                alt="Extra"
+                onclick="
+                    document.getElementById('portfolio-main-image').src=this.src;
+                    document.getElementById('portfolio-description').innerText=
+                    'Descrizione della futura immagine.';
+                "
+            >
+            -->
+
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+    </section>
+
+    <!-- CONTATTI -->
+    <section id="contatti" class="contact">
+    <h2>Contatti</h2>
+
+    <p>
+        📧 Email:
+        <a href="#" onclick="openEmail(event)">
+            alessandrosupport2@gmail.com
+        </a>
+    </p>
+
+    <p>
+    📱 Telefono:
+    <a href="tel:+393516595505">+39 351 659 5505</a>
+    </p>
+
+    <p>
+        💬
+        <a href="https://wa.me/393516595505" target="_blank">
+            Contattami su WhatsApp
+        </a>
+    </p>
+    </section>
+
+    <!-- SCRIPT EMAIL FIX -->
+    <script>
+        function openEmail(event) {
+            event.preventDefault();
+
+            const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+
+            const mailto = "mailto:alessandrosupport2@gmail.com";
+
+            if (isMobile) {
+                window.location.href = mailto;
+            } else {
+                window.open(mailto, "_blank");
+            }
+        }
+    </script>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Alessandro Ruvolo</p>
+    </footer>
+
+    <div id="lightbox" onclick="closeLightbox()">
+    <img id="lightbox-img">
+    </div>
+
+    <script>
+        function openLightbox(src) {
+              const box = document.getElementById("lightbox");
+              const img = document.getElementById("lightbox-img");
+
+              img.src = src;
+              box.style.display = "flex";
+    }
+
+        function closeLightbox() {
+              document.getElementById("lightbox").style.display = "none";
+        }
+    </script>
+
+</body>
+</html>
